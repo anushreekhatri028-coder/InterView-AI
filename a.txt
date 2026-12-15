@@ -1,0 +1,4 @@
+anushreekhatri028_db_user
+57odE9OtMvD9byWD
+
+mongodb+srv://anushreekhatri028_db_user:57odE9OtMvD9byWD@interview-ai-cluster.sao6zy.mongodb.net/interview-master
